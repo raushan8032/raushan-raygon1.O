@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragyon</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+  <h1 class="site-title">Ragyon</h1>
+    <div class="chat-container"> 
+      
+
+        <!-- <div class="user-chat-box">
+            <img src="user.png" alt="" id="userImage" width="50">
+            
+            <div class="user-chat-area">
+                hey i m raushan.
+            
+
+            </div>
+
+
+        </div> -->
+        <!-- <div class="ai-chat-box">
+             <img src="ai.png" alt="" id="aiImage" width="10%">
+              <div class="ai-chat-area"> -->
+           <!-- Hello! How Can I Help you Today?  -->
+              <!-- <img src="loading.webp" alt="" id="load" width="40px">  -->
+
+
+              <!-- Camera Preview Section -->
+
+
+            
+                
+            </div>
+
+
+        </div> 
+
+    </div>
+  <div class="prompt-area">
+
+<!-- Camera Button -->
+<button id="camera" type="button">
+  <img src="camera.svg" alt="Camera" width="25" />
+</button>
+
+<!-- Camera Popup -->
+<div id="cameraPopup" style="display: none;">
+  <video id="cameraPreview" autoplay></video>
+  <button id="captureBtn">📸</button>
+  <button id="closeCamera">❌</button>
+  <canvas id="snapshotCanvas" style="display: none;"></canvas>
+</div>
+
+
+
+
+  <input type="text" id="prompt" placeholder="message...."> 
+
+  <!-- Hidden file input -->
+  <input type="file" id="fileInput" accept="image/*" hidden>
+
+  <!-- Mic Button for Voice Input -->
+<button id="mic" type="button">
+  <img src="mic.svg" alt="Mic" width="25" />
+</button>
+
+
+  <!-- Button to trigger the hidden file input -->
+  <button id="image" type="button" onclick="document.getElementById('fileInput').click();">
+    <img src="image.svg" alt="Upload Image">
+  </button>
+
+  <!-- Submit button -->
+  <button id="submit" type="button">
+    <img src="submit.svg" alt="Submit">
+  </button>
+
+  
+  
+
+
+</div>
+
+
+    <script src="script.js"></script>
+    
+    
+</body>
+</html> 

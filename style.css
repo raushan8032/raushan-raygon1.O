@@ -1,0 +1,283 @@
+/* === Base Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #121629;
+  color: white;
+  overflow: hidden;
+}
+.site-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-top: 0px;
+     background-color: #1f2235;
+    color:linear-gradient(135deg, #5b86e5, #36d1dc);
+    font-family: 'Segoe UI', sans-serif;
+    cursor: pointer;
+    
+    
+}
+.site-title {
+  
+  color:#36d1dc ;
+  
+  
+}
+.site-title:hover{
+  
+  color:rgba(255, 0, 149, 0.595);
+  transform: scale(1.1);
+
+}
+
+
+/* === Chat Container === */
+.chat-container {
+  flex: 1;
+  background-color: #1f2235;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  scroll-behavior: smooth;
+}
+
+/* === Prompt Area === */
+.prompt-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 20px;
+  border-top: 1px solid #2e324b;
+  background-color: #1f2235;
+}
+
+.prompt-area input[type="text"] {
+  width: 60%;
+  height: 60px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  color: #a3cef1;
+  background-color: #121629;
+  box-shadow: inset 0 0 8px #36d1dc;
+  transition: 0.3s ease;
+}
+
+.prompt-area input::placeholder {
+  color: #5b87e5aa;
+}
+
+.prompt-area input:focus {
+  background-color: #1c1f33;
+  box-shadow: 0 0 10px #36d1dc;
+  outline: none;
+}
+
+/* === Buttons (Image & Submit) === */
+.prompt-area button {
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #121629;
+  cursor: pointer;
+  box-shadow: 0 0 10px #36d1dc;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prompt-area button:hover {
+  background-color: #36d1dc;
+  color: white;
+  transform: scale(1.1);
+}
+#image:focus{
+  background-color:rgb(224, 23, 153);
+}
+
+/* === Chat Boxes === */
+.user-chat-box,
+.ai-chat-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.user-chat-box {
+  justify-content: flex-end;
+}
+
+.ai-chat-box {
+  justify-content: flex-start;
+}
+
+/* === Chat Area Styles === */
+.user-chat-area,
+.ai-chat-area {
+  max-width: 70%;
+  padding: 15px 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(54, 209, 220, 0.4);
+  transition: font-size 0.3s ease;
+}
+
+.user-chat-area {
+  background: linear-gradient(135deg, #5b86e5, #36d1dc);
+  color: white;
+  border-radius: 20px 0 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-chat-area {
+  background: linear-gradient(135deg, #232526, #414345);
+  color: #dcdcdc;
+  border-radius: 0 20px 20px 20px;
+}
+
+/* === Hover Effects for Bubbles === */
+.user-chat-area:hover,
+.ai-chat-area:hover {
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* === Profile Images === */
+#userImage,
+#aiImage {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: inset 0 0 8px #36d1dc;
+  transition: transform 0.3s ease;
+  
+}
+
+#userImage:hover,
+#aiImage:hover {
+  transform: scale(1.1);
+  box-shadow: inset 0 0 8px #36d1dc;
+  
+}
+
+/* === Uploaded Image Preview === */
+.choosing {
+  width: 30%;
+  border-radius: 30px;
+}
+
+.choose {
+  width: 50%;
+  height: 50%;
+  border-radius: 50%;
+}
+
+/* === Loader === */
+.load {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgba(65, 67, 69, 0.7);
+  box-shadow: 0 4px 10px rgba(65, 67, 69, 0.7);
+}
+
+/* === Responsive Design === */
+@media (max-width: 600px) {
+  .user-chat-area,
+  .ai-chat-area {
+    max-width: 80%;
+    font-size: 14px;
+  }
+}
+
+#mic:hover {
+  background-color: red;
+  color: white;
+  transform: scale(1.1);
+}
+#mic:focus{
+  background-color: #36d1dc;
+}
+
+
+/* Camera button styling */
+ #camera {
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 0 10px #36d1dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#camera:hover {
+
+background-color:aquamarine;
+  transform: scale(1.1);
+} 
+#camera:focus{
+    background-color: #36d1dc;
+
+}
+
+/* Camera popup modal */
+#cameraPopup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #1f2235;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #36d1dc;
+  z-index: 9999;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+} 
+
+#cameraPreview {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+#captureBtn,
+#closeCamera {
+  background-color: #36d1dc;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#captureBtn:hover,
+#closeCamera:hover {
+  background-color: #5b86e5;
+} 
